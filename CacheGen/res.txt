@@ -1,0 +1,125 @@
+###knorm
+##rate=0.8
+doc_0 0.5
+doc_1 1.0
+doc_2 1.0
+doc_3 1.0
+doc_4 1.0
+doc_5 1.0
+doc_6 1.0
+doc_7 1.0
+doc_8 0.0
+doc_9 0.0
+##rate=0.7
+doc_0 0.5
+doc_1 1.0
+doc_2 1.0
+doc_3 1.0
+doc_4 0.0
+doc_5 1.0
+doc_6 1.0
+doc_7 1.0
+doc_8 0.0
+doc_9 0.0
+##rate=0.5
+doc_0 0.5
+doc_1 1.0
+doc_2 1.0
+doc_3 1.0
+doc_4 1.0
+doc_5 0.5
+doc_6 0.0
+doc_7 1.0
+doc_8 0.0
+doc_9 0.0
+##rate=0.4
+doc_0 0.4
+doc_1 0.5
+doc_2 0.0
+doc_3 0.66666
+doc_4 0.5
+doc_5 0.8
+doc_6 0.0
+doc_7 0.0
+doc_8 0.0
+doc_9 0.0
+##rate=0.3
+doc_0 0.0
+doc_1 0.0
+doc_2 0.0
+doc_3 0.6
+doc_4 1.0
+doc_5 0.0
+doc_6 0.25
+doc_7 0.5
+doc_8 0.0
+doc_9 0.0
+##rate=0.2
+doc_0 0.0
+doc_1 0.0
+doc_2 0.0
+doc_3 0.8
+doc_4 0.0
+doc_5 0.0
+doc_6 0.28
+doc_7 0.0
+doc_8 0.0
+doc_9 0.0
+
+###int8_z_score
+doc_0 0.5
+doc_1 0.0
+doc_2 0.0
+doc_3 0.0
+doc_4 0.0
+doc_5 0.0
+doc_6 0.0
+doc_7 0.0
+doc_8 0.0
+doc_9 0.0
+
+###int8_rate
+doc_0 0.5
+doc_1 0.6
+doc_2-9 0.0
+
+###GEAR_int4_0.1
+doc_0 0.5
+doc_1 0.0
+doc_2 0.16
+doc_3-4 0.0
+doc_5 0.44
+doc_6 0.25
+doc_7-9 0.0
+
+###GEAR_int8_0.1
+doc_0 0.5
+doc_1 0.0
+doc_2 1.0
+doc_3 0.15
+doc_4-6 1.0
+doc_7 0.0 
+doc_8 0.4
+doc_9 0.66
+
+###GEAR_int8_0.5
+doc_0 0.28
+doc_1-2 1.0
+doc_3 0.15
+doc_4,6,7 0.0
+doc_5 1.0
+doc_8 0.14
+doc_9 0.6
+
+###Cross_int8_0.1
+doc_0 0.5
+doc_1-7 1.0
+doc_8 0.4
+doc_9 0.0
+
+###Cross_int4
+doc_0 0.5
+doc_1-6 1.0
+doc_7 0.0
+doc_8 0.4
+doc_9 0.0

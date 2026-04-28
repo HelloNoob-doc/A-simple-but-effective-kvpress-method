@@ -1,0 +1,11 @@
+F1_score:
+doc_0 0.5
+doc_1 1.0
+doc_2 1.0
+doc_3 1.0
+doc_4 1.0
+doc_5 1.0
+doc_6 1.0
+doc_7 1.0
+doc_8 0.4
+doc_9 0.0
